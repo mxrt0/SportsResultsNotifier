@@ -1,0 +1,7 @@
+# Visual Studio defaults + custom rules
+*.user
+*.suo
+bin/
+obj/
+.vs/
+/SportsResultsNotifier/email-creds.json
